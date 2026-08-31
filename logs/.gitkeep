@@ -1,0 +1,2 @@
+# Keep this directory in git but ignore generated log files.
+# Actual .jsonl files are git-ignored via .gitignore.

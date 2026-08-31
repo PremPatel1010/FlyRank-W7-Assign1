@@ -1,0 +1,21 @@
+{
+  "name": "llm-classifier",
+  "version": "1.0.0",
+  "description": "Customer support message classifier powered by OpenRouter LLM",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "hello": "node --env-file=.env src/llm/hello.js",
+    "eval": "node --env-file=.env evals/run.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "express": "^5.2.1",
+    "openai": "^4.67.0",
+    "zod": "^3.23.8"
+  }
+}
